@@ -32,8 +32,8 @@ namespace
 inline bool isDecisionType( const char* t, Lang lang ) noexcept
 {
     return    kindIs( t, "if_statement" )       || kindIs( t, "if_expression" )
-           || kindIs( t, "for_statement" )      || kindIs( t, "for_range_loop" )
-           || kindIs( t, "for_in_statement" )   || kindIs( t, "for_expression" )
+           || kindIs( t, "for_statement" )      || kindIs( t, "enhanced_for_statement" )      || kindIs( t, "for_range_loop" )
+           || kindIs( t, "for_in_statement" )   || kindIs( t, "enhanced_for_statement" )   || kindIs( t, "for_expression" )
            || kindIs( t, "while_statement" )    || kindIs( t, "while_expression" )
            || ( kindIs( t, "do_statement" ) && lang != Lang::Lua ) || kindIs( t, "loop_expression" )
            || ( lang == Lang::Kotlin && kindIs( t, "do_while_statement" ) )   // Kotlin's own do/while spelling —
